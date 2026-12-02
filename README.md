@@ -4,7 +4,7 @@
 
 Este repositório contém o código-fonte do **Analisador de Sentimentos**, um projeto prático desenvolvido e documentado no e-book "EU E IA".
 
-A aplicação utiliza Inteligência Artificial para analisar sentimentos presentes em textos enviados pelo usuário, apresentando o resultado por meio de uma interface web.
+A aplicação utiliza Inteligência Artificial para analisar sentimentos presentes em textos enviados pelo usuário, apresentando os resultados por meio de uma interface web.
 
 O projeto representa uma etapa prática de aprendizado e integração entre programação Python, desenvolvimento web e Inteligência Artificial.
 
@@ -19,7 +19,7 @@ O projeto integra ferramentas de desenvolvimento web e processamento de linguage
 - **Python 3:** linguagem utilizada no desenvolvimento da aplicação.
 - **Flask:** framework web responsável pelas rotas e pelo processamento das requisições.
 - **Hugging Face Transformers:** biblioteca utilizada para executar o pipeline de análise de sentimentos (`sentiment-analysis`).
-- **PyTorch:** biblioteca utilizada como mecanismo de execução de modelos de Inteligência Artificial.
+- **PyTorch:** biblioteca utilizada no ecossistema de execução de modelos de Inteligência Artificial.
 
 ### 🎨 Front-End e Interface
 
@@ -40,24 +40,22 @@ analisador-de-sentimentos/
 ├── templates/
 │   └── index.html
 │
-├── venv/
-│
-├── .gitattributes
-├── .gitignore
 ├── analisador.py
 ├── gunicornanalisador.py
+├── requirements.txt
 ├── README.md
-└── requirements.txt
+├── .gitattributes
+└── .gitignore
 ```
 
 ### Principais arquivos
 
-- **analisador.py:** arquivo principal da aplicação, responsável pelas rotas, recebimento dos textos e execução da análise de sentimentos.
-- **gunicornanalisador.py:** arquivo auxiliar com a importação da aplicação Flask para execução por meio de um servidor compatível.
+- **analisador.py:** arquivo principal da aplicação, responsável pelas rotas, pelo recebimento dos textos e pela execução da análise de sentimentos.
+- **gunicornanalisador.py:** arquivo auxiliar que importa a aplicação Flask.
 - **requirements.txt:** lista das dependências Python necessárias ao projeto.
 - **templates/index.html:** interface HTML da aplicação.
 - **static/style.css:** arquivo responsável pela identidade visual e estilização da interface.
-- **venv/:** ambiente virtual utilizado para isolar as dependências do projeto.
+- **.gitignore:** define arquivos e pastas que não devem ser enviados ao Git.
 
 ---
 
